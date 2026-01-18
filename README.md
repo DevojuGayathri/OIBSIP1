@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Login Authentication System
 
 A simple yet secure user authentication system built with Flask, SQLite, and HTML/CSS.
@@ -125,3 +126,6 @@ This project is open source and available for educational purposes.
 For issues or questions, please refer to the Flask documentation:
 - Flask: https://flask.palletsprojects.com/
 - Werkzeug: https://werkzeug.palletsprojects.com/
+=======
+# OIBSIP1
+>>>>>>> 7a8d121f2105681937e48c01e4f75a8d3a286532
