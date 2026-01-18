@@ -1,0 +1,38 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+  <div class="container">
+    <div class="panel">
+      <h1>Dashboard</h1>
+      <p class="small">Overview and quick actions</p>
+    </div>
+
+    <div>
+      <div class="card">
+        <h2>Hello, {{ user }}</h2>
+        <p class="small">This is your dashboard. Use the links below to navigate.</p>
+        <div class="mt-8 grid">
+          <div class="card-stats">
+            <h3>Profile</h3>
+            <p class="small">View and edit your profile</p>
+          </div>
+          <div class="card-stats">
+            <h3>Settings</h3>
+            <p class="small">Manage preferences</p>
+          </div>
+        </div>
+        <div class="mt-8">
+          <a class="btn btn-ghost" href="{% url 'myapp:login' %}">Sign out</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

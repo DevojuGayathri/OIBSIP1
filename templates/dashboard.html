@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Secured Page</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="navbar">
+        <div class="navbar-content">
+            <h2>Dashboard</h2>
+            <a href="{{ url_for('logout') }}" class="btn-logout">Logout</a>
+        </div>
+    </div>
+    <div class="container">
+        <div class="dashboard-box">
+            <h1>Welcome, {{ username }}!</h1>
+            <p class="welcome-message">You have successfully logged in. This is a secured page that only authenticated users can access.</p>
+            <div class="user-info">
+                <h3>Your Account</h3>
+                <p>Username: <strong>{{ username }}</strong></p>
+                <p>This page demonstrates that the authentication system is working correctly.</p>
+            </div>
+            <div class="features">
+                <h3>Features Implemented:</h3>
+                <ul>
+                    <li>User Registration with validation</li>
+                    <li>User Login with secure password hashing</li>
+                    <li>Session management</li>
+                    <li>Secured page access</li>
+                    <li>Logout functionality</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

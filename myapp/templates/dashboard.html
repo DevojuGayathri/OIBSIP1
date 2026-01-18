@@ -1,0 +1,13 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+<h2>Welcome {{ user }}</h2>
+<p>This is a secured page.</p>
+<a href="/logout">Logout</a>
+</body>
+</html>

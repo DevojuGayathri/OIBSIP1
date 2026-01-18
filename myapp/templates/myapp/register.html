@@ -1,0 +1,36 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Register</title>
+  <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+  <div class="container">
+    <div class="panel">
+      <h1>Create account</h1>
+      <p>Join and start using the dashboard</p>
+    </div>
+
+    <div class="card">
+      <form class="form" method="post" action="{% url 'myapp:register' %}">
+        {% csrf_token %}
+        <div>
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" required />
+        </div>
+        <div>
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" required />
+        </div>
+        <div class="center mt-8">
+          <button class="btn btn-primary" type="submit">Register</button>
+        </div>
+        <p class="small center mt-8">Already have an account? <a href="{% url 'myapp:login' %}">Sign in</a></p>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
